@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "544486600341",
+    "project_id": "carbonfootprint-f471d",
+    "storage_bucket": "carbonfootprint-f471d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544486600341:android:2f1ca49d5fcb192231759c",
+        "android_client_info": {
+          "package_name": "com.example.carbonfootprint.carbonfootprint"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "544486600341-jjimtdut1r302s3l3tnkq89tsgapdmis.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXWMnruf0oSk62pJ2rbGenxrUy8U7C3hQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "544486600341-jjimtdut1r302s3l3tnkq89tsgapdmis.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "544486600341-cedu7c73aq2g415sf9qtkck8eb0amjq8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.carbonfootprint.carbonfootprint"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
